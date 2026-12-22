@@ -18,7 +18,7 @@ CANVAS_SIZE = (800, 800)
 
 def fetch_player_info(uid: str, region: str):
     try:
-        url = f"https://info.killersharmabot.online/player-info?uid={uid}&region={region}"
+        url = f"http://cyberhackerteam.top/api/freefireuidinfo.php?info={uid}&region={region}"
         resp = session.get(url, timeout=IMAGE_TIMEOUT)
         resp.raise_for_status()
         return resp.json()
